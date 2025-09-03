@@ -1,4 +1,3 @@
-![image](https://github.com/fhmiibrhimdev/react-vite-inventories/assets/129714988/ff8743aa-7feb-4135-9122-f3407025664f)
 
 # Laravel React Vite Inventories
 
